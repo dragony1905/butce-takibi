@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bütçe Takibi</string>
+
+    <string name="tab_overview">Özet</string>
+    <string name="tab_transactions">Hareketler</string>
+    <string name="tab_stats">Grafikler</string>
+    <string name="tab_budget">Bütçe</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="action_add">Ekle</string>
+    <string name="action_prev_period">Önceki dönem</string>
+    <string name="action_next_period">Sonraki dönem</string>
+    <string name="action_undo">Geri al</string>
+
+    <string name="type_expense">Gider</string>
+    <string name="type_income">Gelir</string>
+    <string name="balance">Bakiye</string>
+    <string name="recurring_tag">Her ay</string>
+
+    <string name="cat_grocery">Market</string>
+    <string name="cat_food">Yemek</string>
+    <string name="cat_transport">Ulaşım</string>
+    <string name="cat_home">Ev ve kira</string>
+    <string name="cat_bills">Faturalar</string>
+    <string name="cat_health">Sağlık</string>
+    <string name="cat_shopping">Alışveriş</string>
+    <string name="cat_clothing">Giyim</string>
+    <string name="cat_fun">Eğlence</string>
+    <string name="cat_education">Eğitim</string>
+    <string name="cat_travel">Seyahat</string>
+    <string name="cat_sport">Spor</string>
+    <string name="cat_gift">Hediye</string>
+    <string name="cat_pets">Evcil hayvan</string>
+    <string name="cat_kids">Çocuk</string>
+    <string name="cat_debt">Kart ve kredi</string>
+    <string name="cat_other">Diğer</string>
+    <string name="cat_salary">Maaş</string>
+    <string name="cat_side_income">Ek gelir</string>
+    <string name="cat_bonus">Prim</string>
+    <string name="cat_investment">Yatırım</string>
+    <string name="cat_gift_in">Gelen hediye</string>
+    <string name="cat_refund">İade</string>
+
+    <string name="rel_today">Bugün</string>
+    <string name="rel_tomorrow">Yarın</string>
+    <string name="rel_yesterday">Dün</string>
+
+    <string name="ch_budget">Bütçe uyarıları</string>
+    <string name="ch_budget_desc">Bütçene yaklaşınca ya da aşınca haber verir</string>
+    <string name="notif_test_title">🎯 Bütçe uyarıları çalışıyor</string>
+    <string name="notif_test_text">Bir limite yaklaşınca böyle bir bildirim gelecek.</string>
+    <string name="alert_total_name">Aylık bütçe</string>
+    <string name="alert_near_title">%1$s · %%%2$d kullanıldı</string>
+    <string name="alert_near_text">Önümüzdeki %2$d gün için %1$s kaldı.</string>
+    <string name="alert_over_title">%s aşıldı</string>
+    <string name="alert_over_text">%2$s bütçenin %1$s kadarını harcadın, limiti %3$s aştın.</string>
+</resources>
