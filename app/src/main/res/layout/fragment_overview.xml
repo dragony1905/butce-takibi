@@ -87,15 +87,10 @@
 
                             <TextView
                                 android:id="@+id/ov_daily_line"
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_marginTop="10dp"
-                                android:background="@drawable/bg_glass_pill"
+                                android:layout_marginTop="8dp"
                                 android:fontFeatureSettings="tnum"
-                                android:paddingStart="12dp"
-                                android:paddingTop="5dp"
-                                android:paddingEnd="12dp"
-                                android:paddingBottom="5dp"
                                 android:textColor="?attr/colorPrimary"
                                 android:textSize="13sp"
                                 android:textStyle="bold"

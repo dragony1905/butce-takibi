@@ -72,8 +72,13 @@
                                 android:id="@+id/bu_total"
                                 style="@style/Butce.BigNumber"
                                 android:layout_width="match_parent"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="4dp" />
+                                android:layout_height="46dp"
+                                android:layout_marginTop="4dp"
+                                android:autoSizeMaxTextSize="38sp"
+                                android:autoSizeMinTextSize="18sp"
+                                android:autoSizeStepGranularity="1sp"
+                                android:autoSizeTextType="uniform"
+                                android:gravity="center_vertical" />
 
                             <TextView
                                 android:id="@+id/bu_total_sub"
