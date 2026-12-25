@@ -1,0 +1,15 @@
+tap 'Allow' -> YOK
+tap 'Salary' -> 58 355
+tap 'Save' -> 160 404
+tap 'Groceries' -> 58 355
+tap 'Save' -> 160 404
+tap 'Eating out' -> 126 355
+tap 'Save' -> 160 404
+tap 'Activity' -> 124 588
+tap 'Charts' -> 196 588
+tap 'Budget' -> 268 588
+tap 'Set a budget' -> 97 306
+tap 'Save' -> 160 344
+tap 'Overview' -> 52 588
+tap 'Activity' -> 124 588
+tap 'Charts' -> 196 588
