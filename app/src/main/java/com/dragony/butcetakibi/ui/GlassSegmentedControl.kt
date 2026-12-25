@@ -113,7 +113,8 @@ class GlassSegmentedControl @JvmOverloads constructor(
         thumbPaint.color = if (night) {
             ColorUtils.compositeColors(
                 ColorUtils.setAlphaComponent(onSurface, 0x2E),
-                ColorUtils.setAlphaComponent(fillStrong, 0xFF),
+                // Make the see-through glass color opaque over a dark base (alpha 0xFF made it white)
+                ColorUtils.compositeColors(fillStrong, 0xFF26242E.toInt()),
             )
         } else {
             Color.WHITE
